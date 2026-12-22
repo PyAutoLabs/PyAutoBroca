@@ -23,7 +23,7 @@ sections, responsive sizing, light/dark styling and clipboard behavior. Its
 Update control is unavailable until an actual collection service is configured.
 Rendering cached data never advances collection time.
 
-`assistants.json` selects four assistant identities from Mind's `repos.yaml`;
+`assistants.json` selects five assistant identities from Mind's `repos.yaml`;
 it does not duplicate repository paths or remotes. `refresh` reads committed
 files and git state only. It never imports assistant Python or launches models.
 `--pilot` records a cheap file-inventory check per assistant, explicitly separate

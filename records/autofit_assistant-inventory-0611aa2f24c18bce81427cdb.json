@@ -1,0 +1,30 @@
+{
+  "assistant": "autofit_assistant",
+  "assistant_sha": "9a3e3e0a661a3889f8f652925d37a2bd841d5d17",
+  "benchmark": {
+    "id": "assistant-inventory",
+    "sha256": "cebc56f31f163249284eee34bdfe277ff2d332518956f14e92ae0970b57599fd",
+    "version": "1"
+  },
+  "date_precision": "second",
+  "environment": {},
+  "harness": "broca-inventory-v1",
+  "kind": "maintenance",
+  "metrics": {
+    "benchmark_definitions": 1,
+    "benchmark_runner": 1,
+    "instructions": 1,
+    "skills": 1
+  },
+  "model": null,
+  "observed_at": "2026-12-22T10:10:31+00:00",
+  "reason": "Committed-file inventory only; does not evaluate assistant responses or scientific correctness.",
+  "run_id": "autofit_assistant-inventory-0611aa2f24c18bce81427cdb",
+  "schema_version": 1,
+  "source": {
+    "path": "AGENTS.md",
+    "revision": "9a3e3e0a661a3889f8f652925d37a2bd841d5d17",
+    "sha256": "0611aa2f24c18bce81427cdb8813eb9338411535380007194ce43fbc7baa54ef"
+  },
+  "status": "passed"
+}

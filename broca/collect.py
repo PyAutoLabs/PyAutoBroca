@@ -187,12 +187,13 @@ def validate_snapshot(snapshot, names):
 
 
 def check_receipts(root):
-    names = config(root)["assistants"]
+    """Check every receipt. An old one keeps the assistants it covered at the time:
+    only the latest must match assistants.json, which load_snapshot checks."""
     for path in (Path(root) / "receipts").glob("*.json"):
         snapshot = json.loads(path.read_text())
         if digest(snapshot) != path.stem:
             raise InvalidRecord("collection receipt digest mismatch")
-        validate_snapshot(snapshot, names)
+        validate_snapshot(snapshot, {row["assistant"] for row in snapshot["assistants"]})
 
 
 def load_snapshot(root):

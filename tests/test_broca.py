@@ -7,7 +7,7 @@ import pytest
 import yaml
 
 from broca.records import InvalidRecord, comparable, digest, ingest, load_records, validate
-from broca.collect import refresh, load_snapshot
+from broca.collect import check_receipts, refresh, load_snapshot
 from broca.board import evidence_state, render
 
 
@@ -185,3 +185,33 @@ def test_same_day_history_does_not_invent_run_order(root, record):
 def test_unknown_nested_environment_prevents_comparison(record):
     record['environment']['stack']['test'] = None
     assert not comparable(record, record)
+
+
+def test_adding_an_assistant_keeps_old_receipts_valid_but_needs_a_new_collection(tmp_path):
+    def configure(*names):
+        (tmp_path / "assistants.json").write_text(json.dumps(
+            {"schema_version": 1, "assistants": list(names), "evidence_max_age_days": 30}))
+
+    def collect(stamp, *names):
+        snapshot = {"schema_version": 1, "attempted_at": stamp, "refreshed_at": stamp,
+                    "assistants": [{"assistant": n, "status": "collected"} for n in names]}
+        receipt = digest(snapshot)
+        (tmp_path / "receipts").mkdir(exist_ok=True)
+        (tmp_path / "receipts" / f"{receipt}.json").write_text(json.dumps(snapshot))
+        (tmp_path / "latest.json").write_text(json.dumps({"receipt": receipt}))
+
+    configure("one")
+    collect("2026-10-08T12:00:00+00:00", "one")
+    check_receipts(tmp_path)
+
+    configure("one", "two")
+    check_receipts(tmp_path)
+    with pytest.raises(InvalidRecord, match="coverage"):
+        load_snapshot(tmp_path)
+    collect("2026-10-09T12:00:00+00:00", "one", "two")
+    check_receipts(tmp_path)
+    load_snapshot(tmp_path)
+
+    collect("2026-10-10T12:00:00+00:00", "one", "one")
+    with pytest.raises(InvalidRecord, match="coverage"):
+        check_receipts(tmp_path)

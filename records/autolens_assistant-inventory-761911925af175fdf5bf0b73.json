@@ -1,0 +1,30 @@
+{
+  "assistant": "autolens_assistant",
+  "assistant_sha": "8842b0558927b8141c1661b965a299a6cf3f02e3",
+  "benchmark": {
+    "id": "assistant-inventory",
+    "sha256": "cebc56f31f163249284eee34bdfe277ff2d332518956f14e92ae0970b57599fd",
+    "version": "1"
+  },
+  "date_precision": "second",
+  "environment": {},
+  "harness": "broca-inventory-v1",
+  "kind": "maintenance",
+  "metrics": {
+    "benchmark_definitions": 1,
+    "benchmark_runner": 1,
+    "instructions": 1,
+    "skills": 1
+  },
+  "model": null,
+  "observed_at": "2026-12-22T10:10:31+00:00",
+  "reason": "Committed-file inventory only; does not evaluate assistant responses or scientific correctness.",
+  "run_id": "autolens_assistant-inventory-761911925af175fdf5bf0b73",
+  "schema_version": 1,
+  "source": {
+    "path": "AGENTS.md",
+    "revision": "8842b0558927b8141c1661b965a299a6cf3f02e3",
+    "sha256": "761911925af175fdf5bf0b73e78ce35aa6c212069f5c84e19dcf674248b8da89"
+  },
+  "status": "passed"
+}
