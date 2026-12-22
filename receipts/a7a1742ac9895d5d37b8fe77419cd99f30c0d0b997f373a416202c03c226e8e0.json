@@ -1,0 +1,108 @@
+{
+  "assistants": [
+    {
+      "assistant": "autocti_assistant",
+      "benchmarks": [],
+      "checks": {
+        "benchmark_definitions": false,
+        "benchmark_runner": true,
+        "instructions": true,
+        "skills": true
+      },
+      "dirty": false,
+      "errors": [],
+      "github": "PyAutoLabs/autocti_assistant",
+      "imported": 0,
+      "revision": "1c2ec7b0c490b70fd9cc7eef23016f28e19a5e7f",
+      "status": "collected"
+    },
+    {
+      "assistant": "autofit_assistant",
+      "benchmarks": [
+        "benchmarks/prompts/hard_sne_cosmology.md",
+        "benchmarks/prompts/medium_wrap_likelihood.md",
+        "benchmarks/prompts/teacher_workflow.md"
+      ],
+      "checks": {
+        "benchmark_definitions": true,
+        "benchmark_runner": true,
+        "instructions": true,
+        "skills": true
+      },
+      "dirty": false,
+      "errors": [],
+      "github": "PyAutoLabs/autofit_assistant",
+      "imported": 0,
+      "revision": "9a3e3e0a661a3889f8f652925d37a2bd841d5d17",
+      "status": "collected"
+    },
+    {
+      "assistant": "autogalaxy_assistant",
+      "benchmarks": [
+        "benchmarks/prompts/easy_cosj100020_imaging.md",
+        "benchmarks/prompts/hard_multi_band_pixelization.md",
+        "benchmarks/prompts/medium_mge_bulge_disk.md",
+        "benchmarks/prompts/teacher_workflow.md"
+      ],
+      "checks": {
+        "benchmark_definitions": true,
+        "benchmark_runner": true,
+        "instructions": true,
+        "skills": true
+      },
+      "dirty": false,
+      "errors": [],
+      "github": "PyAutoLabs/autogalaxy_assistant",
+      "imported": 0,
+      "revision": "59f2570e3ab9d7aba9dd6e16c81c9a911cae44a5",
+      "status": "collected"
+    },
+    {
+      "assistant": "autolens_assistant",
+      "benchmarks": [
+        "benchmarks/prompts/bootstrap_smoke.md",
+        "benchmarks/prompts/conversational/README.md",
+        "benchmarks/prompts/conversational/easy_cosmos_web_ring.md",
+        "benchmarks/prompts/conversational/hard_group_multi.md",
+        "benchmarks/prompts/conversational/medium_slacs0946_subhalo.md",
+        "benchmarks/prompts/conversational/teacher_workflow.md",
+        "benchmarks/prompts/harness_smoke.md",
+        "benchmarks/prompts/oneshot/cosmos-web-ring-fit/card.md",
+        "benchmarks/prompts/oneshot/forward_model_consistency/card.md",
+        "benchmarks/prompts/oneshot/oneshot-smoke/card.md",
+        "benchmarks/prompts/oneshot/positions_initialised_inference/card.md"
+      ],
+      "checks": {
+        "benchmark_definitions": true,
+        "benchmark_runner": true,
+        "instructions": true,
+        "skills": true
+      },
+      "dirty": false,
+      "errors": [],
+      "github": "PyAutoLabs/autolens_assistant",
+      "imported": 0,
+      "revision": "8842b0558927b8141c1661b965a299a6cf3f02e3",
+      "status": "collected"
+    },
+    {
+      "assistant": "autoreduce_assistant",
+      "benchmarks": [],
+      "checks": {
+        "benchmark_definitions": false,
+        "benchmark_runner": true,
+        "instructions": true,
+        "skills": true
+      },
+      "dirty": false,
+      "errors": [],
+      "github": "PyAutoLabs/autoreduce_assistant",
+      "imported": 0,
+      "revision": "62b958553f66e205195c335f0b9861238ae58e4c",
+      "status": "collected"
+    }
+  ],
+  "attempted_at": "2026-12-22T10:10:31+00:00",
+  "refreshed_at": "2026-12-22T10:10:31+00:00",
+  "schema_version": 1
+}
